@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses | Mepco Schlenk Engineering College</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Mepco Schlenk Engineering College home">
+            <img src="assets/images/college-logo.jpg" alt="Mepco Schlenk Engineering College logo">
+            <span class="brand-text">Mepco Schlenk<br>Engineering College</span>
+        </a>
+        <nav aria-label="Primary navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="courses.html">Courses</a></li>
+                <li class="has-dropdown"><a href="departments.html">Departments</a>
+                    <ul class="dropdown">
+                        <li><a href="departments.html#computer-science">Computer Science</a></li>
+                        <li><a href="departments.html#information-technology">Information Technology</a></li>
+                        <li><a href="departments.html#electronics">Electronics</a></li>
+                        <li><a href="departments.html#mechanical">Mechanical Engineering</a></li>
+                        <li><a href="departments.html#civil">Civil Engineering</a></li>
+                    </ul>
+                </li>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="services.html">Student Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <p class="eyebrow">Course Catalogue</p>
+            <h1>Courses offered this semester.</h1>
+            <p class="lead">Search suggestions use HTML5 datalist autocomplete. The catalogue below is static and organized for academic review.</p>
+        </section>
+
+        <section class="search-box surface" aria-labelledby="course-search-title">
+            <h2 id="course-search-title">Course Search</h2>
+            <label for="course-search">Search by course, department or code</label>
+            <input type="text" id="course-search" name="course-search" list="course-options" autocomplete="off" placeholder="Try CSE201, Database Systems, Electronics">
+            <datalist id="course-options">
+                <option value="CSE201 Data Structures">
+                <option value="CSE202 Database Systems">
+                <option value="IT201 Web Technologies">
+                <option value="IT202 Network Administration">
+                <option value="ECE203 Digital Electronics">
+                <option value="ECE204 Signals and Systems">
+                <option value="MEC201 Engineering Thermodynamics">
+                <option value="MEC202 Manufacturing Processes">
+                <option value="CIV202 Structural Analysis">
+                <option value="CIV203 Surveying">
+                <option value="Computer Science">
+                <option value="Information Technology">
+                <option value="Electronics">
+                <option value="Mechanical Engineering">
+                <option value="Civil Engineering">
+            </datalist>
+        </section>
+
+        <section class="section" aria-labelledby="catalogue-title">
+            <h2 id="catalogue-title">Catalogue Table</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course Code</th>
+                            <th>Course Name</th>
+                            <th>Department</th>
+                            <th>Credits</th>
+                            <th>Semester</th>
+                            <th>Faculty</th>
+                            <th>Course Capacity</th>
+                            <th>Course Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>CSE201</td><td>Data Structures</td><td>Computer Science</td><td>4</td><td>3</td><td>Dr. Anika Rao</td><td>72</td><td><span class="status open">Open</span></td></tr>
+                        <tr><td>CSE202</td><td>Database Systems</td><td>Computer Science</td><td>3</td><td>4</td><td>Prof. Arjun Menon</td><td>68</td><td><span class="status limited">Limited Seats</span></td></tr>
+                        <tr><td>IT201</td><td>Web Technologies</td><td>Information Technology</td><td>3</td><td>3</td><td>Prof. Arjun Menon</td><td>60</td><td><span class="status open">Open</span></td></tr>
+                        <tr><td>IT202</td><td>Network Administration</td><td>Information Technology</td><td>3</td><td>5</td><td>Dr. Meera Nair</td><td>54</td><td><span class="status open">Open</span></td></tr>
+                        <tr><td>ECE203</td><td>Digital Electronics</td><td>Electronics</td><td>4</td><td>3</td><td>Dr. Meera Nair</td><td>66</td><td><span class="status limited">Limited Seats</span></td></tr>
+                        <tr><td>ECE204</td><td>Signals and Systems</td><td>Electronics</td><td>3</td><td>4</td><td>Dr. Anika Rao</td><td>58</td><td><span class="status closed">Closed</span></td></tr>
+                        <tr><td>MEC201</td><td>Engineering Thermodynamics</td><td>Mechanical Engineering</td><td>4</td><td>3</td><td>Prof. Rohan Shah</td><td>70</td><td><span class="status open">Open</span></td></tr>
+                        <tr><td>MEC202</td><td>Manufacturing Processes</td><td>Mechanical Engineering</td><td>3</td><td>4</td><td>Prof. Rohan Shah</td><td>64</td><td><span class="status limited">Limited Seats</span></td></tr>
+                        <tr><td>CIV202</td><td>Structural Analysis</td><td>Civil Engineering</td><td>4</td><td>4</td><td>Dr. Kavya Iyer</td><td>56</td><td><span class="status open">Open</span></td></tr>
+                        <tr><td>CIV203</td><td>Surveying</td><td>Civil Engineering</td><td>3</td><td>3</td><td>Prof. Nikhil Das</td><td>52</td><td><span class="status open">Open</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section">
+            <p class="eyebrow">Topics and Prerequisites</p>
+            <h2>Selected course details</h2>
+            <div class="course-detail-grid">
+                <article class="course-note">
+                    <h3>CSE201 Data Structures</h3>
+                    <p>Topics</p>
+                    <ul>
+                        <li>Arrays and linked lists</li>
+                        <li>Trees and graphs</li>
+                        <li>Searching and sorting</li>
+                    </ul>
+                    <p>Prerequisites</p>
+                    <ul>
+                        <li>Programming Fundamentals</li>
+                        <li>Discrete Mathematics</li>
+                    </ul>
+                </article>
+                <article class="course-note">
+                    <h3>ECE203 Digital Electronics</h3>
+                    <p>Topics</p>
+                    <ul>
+                        <li>Logic gates</li>
+                        <li>Combinational circuits</li>
+                        <li>Sequential circuits</li>
+                    </ul>
+                    <p>Prerequisites</p>
+                    <ul>
+                        <li>Basic Electronics</li>
+                        <li>Engineering Mathematics</li>
+                    </ul>
+                </article>
+                <article class="course-note">
+                    <h3>MEC201 Thermodynamics</h3>
+                    <p>Topics</p>
+                    <ul>
+                        <li>Properties of pure substances</li>
+                        <li>First and second laws</li>
+                        <li>Heat engines</li>
+                    </ul>
+                    <p>Prerequisites</p>
+                    <ul>
+                        <li>Engineering Physics</li>
+                        <li>Applied Mathematics</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div><h3>Mepco Schlenk Engineering College</h3><p class="muted">Course information and registration for the current semester.</p><p class="copyright">&copy; 2026 Mepco Schlenk Engineering College.</p></div>
+        <div class="footer-links"><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="departments.html">Departments</a><a href="faculty.html">Faculty</a><a href="registration.html">Registration</a><a href="services.html">Services</a><a href="contact.html">Contact</a></div>
+        <address>College Road, Virudhunagar District<br>Tamil Nadu 626005<br>academics@mepcoschlenk.example</address>
+    </footer>
+</body>
+</html>

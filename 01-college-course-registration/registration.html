@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration | Mepco Schlenk Engineering College</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Mepco Schlenk Engineering College home">
+            <img src="assets/images/college-logo.jpg" alt="Mepco Schlenk Engineering College logo">
+            <span class="brand-text">Mepco Schlenk<br>Engineering College</span>
+        </a>
+        <nav aria-label="Primary navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li class="has-dropdown"><a href="departments.html">Departments</a>
+                    <ul class="dropdown">
+                        <li><a href="departments.html#computer-science">Computer Science</a></li>
+                        <li><a href="departments.html#information-technology">Information Technology</a></li>
+                        <li><a href="departments.html#electronics">Electronics</a></li>
+                        <li><a href="departments.html#mechanical">Mechanical Engineering</a></li>
+                        <li><a href="departments.html#civil">Civil Engineering</a></li>
+                    </ul>
+                </li>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a class="active" href="registration.html">Registration</a></li>
+                <li><a href="services.html">Student Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <p class="eyebrow">Course Registration</p>
+            <h1>Submit your semester course choices.</h1>
+            <p class="lead">This static HTML5 form demonstrates native browser validation and course selection controls for the assignment.</p>
+        </section>
+
+        <form class="registration-form surface" action="#" method="post">
+            <div class="form-grid">
+                <div class="field">
+                    <label for="student-name">Student Name</label>
+                    <input type="text" id="student-name" name="student-name" required autocomplete="name" placeholder="Enter full name">
+                </div>
+                <div class="field">
+                    <label for="register-number">Register Number</label>
+                    <input type="text" id="register-number" name="register-number" required autocomplete="off" placeholder="Example: MSEC23CS045">
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required autocomplete="email" placeholder="student@example.com">
+                </div>
+                <div class="field">
+                    <label for="mobile">Mobile Number</label>
+                    <input type="tel" id="mobile" name="mobile" required autocomplete="tel" placeholder="10 digit mobile number" pattern="[0-9]{10}">
+                </div>
+                <div class="field">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob" required min="1998-01-01" max="2010-12-31">
+                </div>
+                <div class="field">
+                    <label for="department">Department</label>
+                    <select id="department" name="department" required>
+                        <option value="">Select department</option>
+                        <option>Computer Science</option>
+                        <option>Information Technology</option>
+                        <option>Electronics</option>
+                        <option>Mechanical Engineering</option>
+                        <option>Civil Engineering</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="semester">Semester</label>
+                    <select id="semester" name="semester" required>
+                        <option value="">Select semester</option>
+                        <option>Semester 1</option>
+                        <option>Semester 2</option>
+                        <option>Semester 3</option>
+                        <option>Semester 4</option>
+                        <option>Semester 5</option>
+                        <option>Semester 6</option>
+                        <option>Semester 7</option>
+                        <option>Semester 8</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="course">Course Selection</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select course</option>
+                        <optgroup label="Computer Science">
+                            <option>CSE201 Data Structures</option>
+                            <option>CSE202 Database Systems</option>
+                        </optgroup>
+                        <optgroup label="Information Technology">
+                            <option>IT201 Web Technologies</option>
+                            <option>IT202 Network Administration</option>
+                        </optgroup>
+                        <optgroup label="Electronics">
+                            <option>ECE203 Digital Electronics</option>
+                            <option>ECE204 Signals and Systems</option>
+                        </optgroup>
+                        <optgroup label="Mechanical Engineering">
+                            <option>MEC201 Engineering Thermodynamics</option>
+                            <option>MEC202 Manufacturing Processes</option>
+                        </optgroup>
+                        <optgroup label="Civil Engineering">
+                            <option>CIV202 Structural Analysis</option>
+                            <option>CIV203 Surveying</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="credits">Number of Credits</label>
+                    <input type="number" id="credits" name="credits" min="1" max="24" step="1" required placeholder="Example: 18">
+                </div>
+                <div class="field">
+                    <label for="elective">Preferred Elective</label>
+                    <select id="elective" name="elective" required>
+                        <option value="">Select preferred elective</option>
+                        <option>CSE202 Database Systems</option>
+                        <option>IT202 Network Administration</option>
+                        <option>ECE204 Signals and Systems</option>
+                        <option>MEC202 Manufacturing Processes</option>
+                        <option>CIV203 Surveying</option>
+                    </select>
+                </div>
+                <fieldset class="field full">
+                    <legend>Course Type</legend>
+                    <div class="choice-row">
+                        <label class="choice"><input type="radio" name="course-type" value="core" required> Core</label>
+                        <label class="choice"><input type="radio" name="course-type" value="elective"> Elective</label>
+                    </div>
+                </fieldset>
+                <div class="field">
+                    <label for="registration-date">Registration Date</label>
+                    <input type="date" id="registration-date" name="registration-date" required min="2026-08-18" max="2026-08-31">
+                </div>
+                <div class="field">
+                    <label class="choice"><input type="checkbox" name="confirmation" required> I confirm that the information provided above is correct.</label>
+                </div>
+                <div class="field full">
+                    <button class="button primary" type="submit">Submit Registration</button>
+                </div>
+            </div>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <div><h3>Mepco Schlenk Engineering College</h3><p class="muted">Static HTML5 registration form with native validation.</p><p class="copyright">&copy; 2026 Mepco Schlenk Engineering College.</p></div>
+        <div class="footer-links"><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="departments.html">Departments</a><a href="faculty.html">Faculty</a><a href="registration.html">Registration</a><a href="services.html">Services</a><a href="contact.html">Contact</a></div>
+        <address>College Road, Virudhunagar District<br>Tamil Nadu 626005<br>academics@mepcoschlenk.example</address>
+    </footer>
+</body>
+</html>
